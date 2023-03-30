@@ -11,6 +11,7 @@
 
 ### :bookmark_tabs: Sobre o projeto:
 <p>
+O projeto consiste no acompanhamento das mudanças no ambiente a partir das medidas recebidas de sensores. Portanto, para esta primeira sprint, implementamos o cadastro e a visualização (através de tabelas) de parâmetros, estações, alertas e usuários, além de permitir a visualização das mediadas recebidas através de um dashboard e a visualização do histórico de alertas (reports). 
 </p>
   
   
@@ -20,7 +21,7 @@
 
  Os requisitos abrangidos por essa sprint são: 
    <br></br>
-   <img src=""> 
+   <img src="API 2023-1 - Backlog Sprint 1.jpg"> 
 
  <p align="center">
 
