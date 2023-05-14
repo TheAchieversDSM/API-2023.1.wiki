@@ -19,6 +19,3 @@ Fix | Branch de correções, usada para corrigir bugs críticos no código que e
 
 
 <h3 id="#testes">📝 Testes</h3>
-![gitHubActions](https://github.com/TheAchieversDSM/API-2023.1/assets/88436966/4a587790-ece2-4f9b-8512-8504091555f4)
-
-
