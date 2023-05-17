@@ -12,9 +12,14 @@
 Nome | Descritivo
 -- | --
 Main | Branch principal, a versão "estável" do código usada em produção.
+Hotfix | Branch de correções, usada para corrigir bugs críticos no código que estão afetando a branch de desenvolvimento, a "develop".
+Homologação | 
 Develop | Branch de desenvolvimento, usada para integrar diferentes funcionalidades ou correções antes de mesclá-las com a branch "main".
-Fix | Branch de correções, usada para corrigir bugs críticos no código que estão afetando a branch de desenvolvimento, a "develop".
+Tasks |
 
+
+<br></br>
+![branches](https://github.com/TheAchieversDSM/API-2023.1/assets/88436966/e7fd1262-4298-42a1-b55c-849734b3f5be)
 <br></br>
 
 
