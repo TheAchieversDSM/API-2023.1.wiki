@@ -18,7 +18,8 @@ Develop | Branch de desenvolvimento, usada para integrar diferentes funcionalida
 Tasks | São branches utilizadas para o desenvolvimento de funcionalidades específicas e seguem uma convenção de nome, no caso [Nome do projeto]-[Numero do card]-[Nome do card "opcional"], exemplo "API20231-202-vercel" (Convenção padrão do Jira). Após ser realizado o merge com a "develop" a branch criada para a funcionalidade é deletada.
 
 <br></br>
-![API 2023-1 - branchDocumentation](https://github.com/TheAchieversDSM/API-2023.1/assets/88436966/a00d3ef4-af2c-428d-a707-990b68cd854f)
+![API 2023-1 - Branches](https://github.com/TheAchieversDSM/API-2023.1/assets/88436966/247c7e5e-cd29-4757-bb91-1c662250d0cb)
+
 <br></br>
 
 
