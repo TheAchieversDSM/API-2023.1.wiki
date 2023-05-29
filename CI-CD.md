@@ -12,11 +12,10 @@
 Nome | Descritivo
 -- | --
 Main | Branch principal, a versão "estável" do código usada em produção.
-Hotfix | Branch de correções, usada para corrigir bugs críticos no código que estão afetando a branch de desenvolvimento, a "develop".
-Homologação | 
-Develop | Branch de desenvolvimento, usada para integrar diferentes funcionalidades ou correções antes de mesclá-las com a branch "main".
-Tasks |
-
+Hotfix | Branch de correções, usada para corrigir bugs críticos no código que estão afetando o sistema em produção, a branch "main". Quando concluída, ela é excluída após realizar o merge com a "main".  
+Pre-release | Branch de homologação, usada como intermédio entre as branches "develop" e "main", na qual é executado o deploy para preview quando um pull request é realizado.
+Develop | Branch de desenvolvimento, usada para integrar diferentes funcionalidades ou correções antes de mesclá-las com a branch "pre-release".
+Tasks | São branches utilizadas para o desenvolvimento de funcionalidades específicas e seguem uma convenção de nome, no caso [Nome do projeto]-[Numero do card]-[Nome do card "opcional"], exemplo "API20231-202-vercel" (Convenção padrão do Jira). Após ser realizado o merge com a "develop" a branch criada para a funcionalidade é deletada.
 
 <br></br>
 ![API 2023-1 - branchDocumentation](https://github.com/TheAchieversDSM/API-2023.1/assets/88436966/a00d3ef4-af2c-428d-a707-990b68cd854f)
