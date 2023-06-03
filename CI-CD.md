@@ -2,6 +2,8 @@
 
 <h1 align="center">CI/CD</h1>
  <p align="center">
+     <a href="#devops">Devops</a> • 
+     <a href="#ferramentas">Ferramentas</a> • 
      <a href="#branches">Branches</a> • 
      <a href="#testes">Testes</a>
 </p>
