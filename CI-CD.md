@@ -23,6 +23,13 @@ Cypress | Teste de Integração | Com objetivo de permitir que as equipes realiz
 SonarQube Cloud | Teste de Qualidade | Como objetivo de ajudar as equipes de desenvolvimento a melhorar a qualidade do código de seus projetos. 
 Vercel | Deploy | Com objetivo de simplificar o processo de implantação e fornecer um ambiente de hospedagem escalável e confiável para aplicativos web. 
 
+<p>
+A integração das ferramentas citadas anteriormente proporciona um fluxo de trabalho ágil e eficiente no desenvolvimento de software, sinergizando com a metodologia Scrum. 
+</p>
+<p>
+Essa integração resulta em um workflow mais colaborativo e confiável, permitindo que as equipes desenvolvam e entreguem um software de alta qualidade de maneira rápida e consistente, mantendo-se sempre alinhado com os princípios de DevOps.
+</p>
+
 ##### 🔗 Para mais informações, acesse nossa documentação por <a href="https://github.com/TheAchieversDSM/API-2023.1/blob/main/images/CI-CD.pdf">aqui</a>.
 
 <h3 id="#branches">🌱 Branches</h3>
