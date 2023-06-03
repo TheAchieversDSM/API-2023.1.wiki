@@ -6,6 +6,22 @@
      <a href="#testes">Testes</a>
 </p>
 
+<h3 id="#devops">♾ O que é DevOps?</h3>
+<p>
+DevOps é uma abordagem que busca integrar equipes de desenvolvimento e operações para promover uma cultura de colaboração contínua e acelerar o ciclo de vida do desenvolvimento de software. Uma das práticas-chave no contexto do DevOps é a integração e entrega contínua (CI/CD), que envolve a automação de processos, como a compilação, teste e implantação, para permitir a entrega rápida e confiável de novas funcionalidades.
+</p>
+
+<h3 id="#ferramentas">🛠 Ferramentas</h3>
+
+Nome | Função | Descritivo |
+-----|--------|------------|
+JIRA | Gerenciamento de Projetos | Com o objetivo de auxiliar equipes no planejamento, acompanhamento e rastreamento de tarefas e eventuais problemas ao longo desenvolvimento de software.
+Github Actions | Automação de fluxos | Com objetivo de permitir que as equipes automatizem e gerenciem tarefas repetitivas ou complexas relacionadas ao desenvolvimento de software.
+Cypress | Teste de Integração | Com objetivo de permitir que as equipes realizem testes automatizados eficientes e confiáveis na interface de usuário de seus aplicativos.
+SonarQube Cloud | Teste de Qualidade | Como objetivo de ajudar as equipes de desenvolvimento a melhorar a qualidade do código de seus projetos. 
+Vercel | Deploy | Com objetivo de simplificar o processo de implantação e fornecer um ambiente de hospedagem escalável e confiável para aplicativos web. 
+
+##### 🔗 Para mais informações, acesse nossa documentação por <a href="https://github.com/TheAchieversDSM/API-2023.1/blob/main/images/CI-CD.pdf">aqui</a>.
 
 <h3 id="#branches">🌱 Branches</h3>
 
@@ -26,5 +42,5 @@ Tasks | São branches utilizadas para o desenvolvimento de funcionalidades espec
 <h3 id="#testes">📝 Testes</h3>
 <img src="https://github.com/TheAchieversDSM/API-2023.1/assets/88410321/cc19d99d-8b67-4909-8b1f-0fcd067cb662.gif" width="1200">
 
-### Teste das funcionalidades de criar e visualizar do parâmetro, além de seguir com a atualização e inativação do mesmo. Além disso, temos também outro teste com as mesmas funcionalidades para estação, contando também com verificação da função de login, sendo eles tentativas corretas e incorretas. 
+#### Teste das funcionalidades de criar e visualizar de estações, além de seguir com a atualização e inativação do mesmo, contando também com verificação da função de login, sendo eles tentativas corretas e incorretas. 
 <img src="https://github.com/TheAchieversDSM/API-2023.1/assets/88410321/5b8e16a8-c921-48eb-a385-d861a7dec014" width="1200">
