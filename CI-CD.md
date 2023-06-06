@@ -17,10 +17,10 @@ DevOps é uma abordagem que busca integrar equipes de desenvolvimento e operaç�
 
 Nome | Função | Descritivo |
 -----|--------|------------|
-JIRA | Gerenciamento de Projetos | Com o objetivo de auxiliar equipes no planejamento, acompanhamento e rastreamento de tarefas e eventuais problemas ao longo desenvolvimento de software.
+JIRA | Gerenciamento de Atividades de Projetos | Com o objetivo de auxiliar equipes no planejamento, acompanhamento e rastreamento de tarefas e eventuais problemas ao longo desenvolvimento de software.
 Github Actions | Automação de fluxos | Com objetivo de permitir que as equipes automatizem e gerenciem tarefas repetitivas ou complexas relacionadas ao desenvolvimento de software.
 Cypress | Teste de Integração | Com objetivo de permitir que as equipes realizem testes automatizados eficientes e confiáveis na interface de usuário de seus aplicativos.
-SonarQube Cloud | Teste de Qualidade | Como objetivo de ajudar as equipes de desenvolvimento a melhorar a qualidade do código de seus projetos. 
+SonarCloud | Teste de Qualidade | Como objetivo de ajudar as equipes de desenvolvimento a melhorar a qualidade do código de seus projetos. 
 Vercel | Deploy | Com objetivo de simplificar o processo de implantação e fornecer um ambiente de hospedagem escalável e confiável para aplicativos web. 
 
 <p>
@@ -49,7 +49,19 @@ Tasks | São branches utilizadas para o desenvolvimento de funcionalidades espec
 
 
 <h3 id="#testes">📝 Testes</h3>
+
+#### Automação de testes: Github Actions
+<p>O Github Actions está presente tanto no respositório do Back-end, quanto do Front-end e vem para facilitar a vida da equipe desenvolvedora por meio da automatização dos testes e, ao mesmo tempo, integrando outros testes presentes no projeto, como o de integração e de qualidade.</p>
 <img src="https://github.com/TheAchieversDSM/API-2023.1/assets/88410321/cc19d99d-8b67-4909-8b1f-0fcd067cb662.gif" width="1200">
 
-#### Teste das funcionalidades de criar e visualizar de estações, além de seguir com a atualização e inativação do mesmo, contando também com verificação da função de login, sendo eles tentativas corretas e incorretas. 
+#### Teste de integração: Cypress
+<p>Por meio do script do Github Actions, o teste do Cypress é rodado e um teste de coverage também é gerado.</p>
+<p>Teste das funcionalidades de criar e visualizar de estações, além de seguir com a atualização e inativação do mesmo, contando também com verificação da função de login, sendo eles tentativas corretas e incorretas.</p>
 <img src="https://github.com/TheAchieversDSM/API-2023.1/assets/88410321/5b8e16a8-c921-48eb-a385-d861a7dec014" width="1200">
+
+#### Teste de Qualidade: SonarCloud
+<p>Após cada merge, o SonarCloud, já que está relacionado ao repositório do Front-end, faz um diagnóstico do código-fonte e já determina quantidade de bugs, manutenções futuras, códigos duplicados e até mesmo falhas de segurança, sendo este primordial para funcionar, uma vez que não passa no teste caso tenha outro resultado além de 100%.</p>
+<img width="1200" alt="image" src="https://github.com/TheAchieversDSM/API-2023.1/assets/88410321/4b634b4e-993d-4aed-b86d-3530a9c44d69">
+<img width="1200" alt="image" src="https://github.com/TheAchieversDSM/API-2023.1/assets/88410321/b3412e81-97ad-4e83-9a25-eb9b7795da47">
+
+
