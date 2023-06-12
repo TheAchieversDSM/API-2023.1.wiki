@@ -43,15 +43,22 @@ Develop | Branch de desenvolvimento, usada para integrar diferentes funcionalida
 Tasks | São branches utilizadas para o desenvolvimento de funcionalidades específicas e seguem uma convenção de nome, no caso [Nome do projeto]-[Numero do card]-[Nome do card "opcional"], exemplo "API20231-202-vercel" (Convenção padrão do Jira). Após ser realizado o merge com a "develop" a branch criada para a funcionalidade é deletada.
 
 <br></br>
-![API 2023-1 - Branches](https://github.com/TheAchieversDSM/API-2023.1/assets/88436966/247c7e5e-cd29-4757-bb91-1c662250d0cb)
+<img src="https://github.com/TheAchieversDSM/API-2023.1/assets/88436966/247c7e5e-cd29-4757-bb91-1c662250d0cb" width="1200">
 
 <br></br>
 
 
 <h3 id="#testes">📝 Testes</h3>
 
+#### Gerenciamento de Atividades de Projeto: Jira
+<p>O Jira é uma ferramenta completa que auxilia no gerenciamento de atividades referentes a um projeto específico, facilitando a visualização do andamento do mesmo para o Scrum Master, no caso da metodologia ágil.</p>
+<p>Nele é possível fazer uma documentação inicial sobre o projeto com todas as informações necessárias para o melhor desenvolvimento, sem desvios dos requisitos, listando objetivo, indicadores de sucesso e muito mais, além do link com os épicos, visão macro da tarefa, que, ao clicar, evidencia as tarefas referentes a ele.</p>
+<p>Dentro das tarefas, também é possível ver os commits, branches e deploys relacionados a cada uma delas, facilitando o <em>tracking</em>.</p>
+
+<img src="https://github.com/TheAchieversDSM/API-2023.1/assets/88410321/be6daaee-93f4-45bf-addc-769ded5b2019" width="1200">
+
 #### Automação de testes: Github Actions
-<p>O Github Actions está presente tanto no respositório do Back-end, quanto do Front-end e vem para facilitar a vida da equipe desenvolvedora por meio da automatização dos testes e, ao mesmo tempo, integrando outros testes presentes no projeto, como o de integração e de qualidade.</p>
+<p>O Github Actions está presente tanto no respositório do Back-end, quanto do Front-end e vem para facilitar a vida da equipe desenvolvedora por meio da automatização dos testes e, ao mesmo tempo, integrando outros testes presentes no projeto, como o de integração, de qualidade e, inclusive, o de deploy.</p>
 <img src="https://github.com/TheAchieversDSM/API-2023.1/assets/88410321/cc19d99d-8b67-4909-8b1f-0fcd067cb662.gif" width="1200">
 
 #### Teste de integração: Cypress
@@ -64,4 +71,9 @@ Tasks | São branches utilizadas para o desenvolvimento de funcionalidades espec
 <img width="1200" alt="image" src="https://github.com/TheAchieversDSM/API-2023.1/assets/88410321/4b634b4e-993d-4aed-b86d-3530a9c44d69">
 <img width="1200" alt="image" src="https://github.com/TheAchieversDSM/API-2023.1/assets/88410321/b3412e81-97ad-4e83-9a25-eb9b7795da47">
 
+#### Deploy: Vercel
+<p>O último estágio da integração contínua é o deploy e, para o front-end, foi utilizado o Vercel.</p>
+<p>Para o deploy ser o mais acurado possível e prevenir falhas quando em produção, por meio de um script do Github Actions, o processo só é finalizado se o teste de integração e qualidade passarem sem erros.</p>
+<p>O sistema pode ser acessado por esse <a href="https://theachievers-front-end.vercel.app/">link</a></p>
 
+<img width="1200" alt="image" src="https://github.com/TheAchieversDSM/API-2023.1/assets/88410321/cd7ce86f-589a-455f-9af7-9785ad10d9e7">
